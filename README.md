@@ -1,0 +1,1 @@
+# AI Pricing Discrimination\n\nAI Pricing Discrimination - Evidence-based systemic critique.\n\nKeywords: ai, pricing, discrimination\n\nView full investigation: https://ai-labor-truth.manus.space
